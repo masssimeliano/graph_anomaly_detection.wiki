@@ -15,4 +15,4 @@
 
 ### Medium datasets (<240.000 edges & <11.000 nodes)
 
-<img src="https://github.com/masssimeliano/graph_anomaly_detection/blob/master/results/unsupervised/anomalyedae/kick_off_2/plot_2025-05-02%2020-36-08_8.png?raw=true" width="50%" style="margin-right:10px;" /><img src="https://github.com/masssimeliano/graph_anomaly_detection/blob/master/results/unsupervised/anomalyedae/kick_off/plot_2025-05-02%2019-30-27_2.png?raw=true" width="50%" style="margin-right:10px;" />
+<img src="https://github.com/masssimeliano/graph_anomaly_detection/blob/master/results/unsupervised/anomalyedae/kick_off_2/myplot.png?raw=true" width="50%" style="margin-right:10px;" /><img src="https://github.com/masssimeliano/graph_anomaly_detection/blob/master/results/unsupervised/anomalyedae/kick_off_2/myplot2.png?raw=true" width="50%" style="margin-right:10px;" />
